@@ -23,7 +23,7 @@ Terraform atom that provisions an [AWS CloudFront Cache Policy](https://registry
 
 ```hcl
 module "cache_policy" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-cloudfront-cache-policy-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-cloudfront-cache-policy-aws.git?ref=v1.1.0"
 
   namespace   = "eg"
   environment = "prod"
